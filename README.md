@@ -2,5 +2,6 @@
 
 Página web de delia's studio: marketing, IA y diseño.
 
-La página completa está en `index.html` (un solo archivo, sin pasos de compilación).
+La página está en `index.html`, con fotos y tipografías en `assets/` (sin pasos de compilación).
+Hoy muestra el programa grupal «Del post al cobro».
 Netlify la publica directamente desde la rama `main`.
