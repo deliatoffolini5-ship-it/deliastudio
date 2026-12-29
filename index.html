@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>delia's studio · Vendé con tu Instagram · programa grupal enero 2027</title>
-<meta name="claude:search" content="Landing page animada de delia's studio para el programa grupal Vendé con tu Instagram: 5 clases en vivo para emprendedoras sobre marca, contenido, carruseles, reels y ventas por DM. Animación de apertura, programa por semana, lo que te llevás, precio en dólares con cuenta regresiva del 2x1, preguntas y botones a WhatsApp.">
+<meta name="claude:search" content="Landing page animada de delia's studio para el programa grupal Vendé con tu Instagram: 5 clases en vivo para emprendedoras sobre marca, contenido, carruseles, reels y ventas por DM. Animación de apertura, programa por semana, lo que te llevás, precio en pesos con cuenta regresiva del 2x1, preguntas y botones a WhatsApp.">
 <meta name="description" content="Vendé con tu Instagram: programa grupal de 5 clases en vivo para emprendedoras. Marca, contenido, carruseles, reels y ventas por DM. Arranca el 12 de enero.">
 <style>
 @font-face{font-family:Inst;src:url(assets/inst.woff2) format('woff2');font-display:swap}
@@ -218,7 +218,7 @@ nav .cta:hover{background:var(--ink);color:var(--bg)}
 .card{background:var(--bg);border-radius:30px;padding:44px;box-shadow:0 40px 80px -40px rgba(31,23,20,.3);position:relative;overflow:hidden}
 .card .tag{display:inline-block;background:var(--ink);color:var(--bg);font-size:13px;font-weight:600;border-radius:999px;padding:7px 14px;margin-bottom:24px}
 .card .old{color:var(--mute);text-decoration:line-through;font-size:20px}
-.card .now{font-family:Inst;font-size:clamp(88px,13vw,150px);line-height:.9;margin:6px 0 10px;color:var(--acc);letter-spacing:-.03em}
+.card .now{font-family:Inst;font-size:clamp(76px,11vw,130px);line-height:.9;margin:6px 0 10px;color:var(--acc);letter-spacing:-.03em}
 .card .now .pc{display:block;font-family:Man;font-size:20px;font-weight:600;line-height:1.3;color:var(--ink);letter-spacing:0;margin-top:12px}
 .card .pre{margin-top:14px;font-size:15px;background:var(--soft);border-radius:12px;padding:10px 14px}
 .card .sub{color:var(--mute);font-size:15px}
@@ -249,8 +249,8 @@ nav .cta:hover{background:var(--ink);color:var(--bg)}
     </div>
     <div class="card rv">
       <span class="tag" id="ptag">2x1 navideño hasta el 1/1</span>
-      <div class="now" id="pnow">60 USD<span class="pc">el programa completo: 5 clases + materiales</span></div>
-      <div class="sub" id="psub">o 2 cuotas de 32 USD · o su equivalente en pesos al cambio del día</div>
+      <div class="now" id="pnow">$90.000<span class="pc">el programa completo: 5 clases + materiales</span></div>
+      <div class="sub" id="psub">o 2 cuotas de $48.000 · transferencia o Mercado Pago</div>
       <div class="pre" id="ppre">2x1 navideño: <b>vení con una amiga</b> reservando hasta el 1 de enero</div>
       <div class="cd" id="cd" aria-label="Tiempo que queda del 2x1"><div><b id="dd">0</b><small>días</small></div><div><b id="hh">0</b><small>horas</small></div><div><b id="mm">0</b><small>min</small></div><div><b id="ss">0</b><small>seg</small></div></div>
       <div class="seats"><div class="t"><span>Cupos por grupo</span><b>10</b></div><div class="bar"><i id="seat"></i></div></div>
@@ -299,7 +299,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 <footer><div class="wrap"><span>© 2026 delia's studio · San Justo, Santa Fe · WhatsApp 3498 430026</span><a href="https://www.instagram.com/deliatoffolini_/" target="_blank" rel="noopener">@deliatoffolini_</a></div></footer>
-<div class="float" id="float"><a class="btn" href="#precio">Reservá tu lugar · 60 USD <span class="ar">→</span></a></div>
+<div class="float" id="float"><a class="btn" href="#precio">Reservá tu lugar · $90.000 <span class="ar">→</span></a></div>
 
 <script>
 {
@@ -316,7 +316,7 @@ const steps=[
 document.getElementById('steps').innerHTML=steps.map((s,i)=>`<article class="step"><div class="n">0${i+1}</div><div><h3>${s[0]}</h3><p>${s[1]}</p></div><span class="wk">${s[2]}</span></article>`).join('');
 const inc=['5 clases en vivo de 90 minutos, con grabación','Plantillas de carruseles editables en Canva','Tu manual de marca e identidad visual editable','Calendario de contenido de 30 días','Guiones de DM para consultas y ventas','Planilla para analizar métricas y estadísticas','Grupo de WhatsApp durante las 5 semanas','Revisión de tu perfil al empezar y al terminar','Devoluciones de tus posteos y reels','Una consulta individual de 20 minutos','Certificado de finalización'];
 document.getElementById('inc').innerHTML=inc.map((t,i)=>`<li class="rv" style="transition-delay:${i*.06}s">${SP}<span>${t}</span></li>`).join('');
-const faq=[['¿Para quién es?','Para emprendedoras y profesionales que venden, o quieren vender, por Instagram. No hace falta saber de diseño, edición ni IA.'],['¿Cuánto sale?','60 USD el programa completo, o 2 cuotas de 32 USD. Podés pagar el equivalente en pesos al cambio del día.'],['¿Cómo es el 2x1?','Reservando hasta el 1 de enero, venís con una amiga y pagan un solo lugar.'],['¿Y si no puedo estar en vivo?','Todas las clases quedan grabadas y podés hacer tus consultas en el grupo de WhatsApp.'],['¿Sirve para mi rubro?','Si vendés por Instagram o WhatsApp, sí: productos, servicios o profesiones.'],['¿Cuánto tiempo me lleva?','Una clase de 90 minutos por semana y un rato para practicar.'],['¿Recibo certificado?','Sí, al terminar el programa recibís un certificado de finalización.'],['¿Y si no se completa el grupo?','La apertura está sujeta a un mínimo de inscriptas. Si no se llega, te devolvemos el dinero o pasás a la edición siguiente.']];
+const faq=[['¿Para quién es?','Para emprendedoras y profesionales que venden, o quieren vender, por Instagram. No hace falta saber de diseño, edición ni IA.'],['¿Cuánto sale?','$90.000 el programa completo, o 2 cuotas de $48.000. Por transferencia o Mercado Pago.'],['¿Cómo es el 2x1?','Reservando hasta el 1 de enero, venís con una amiga y pagan un solo lugar.'],['¿Y si no puedo estar en vivo?','Todas las clases quedan grabadas y podés hacer tus consultas en el grupo de WhatsApp.'],['¿Sirve para mi rubro?','Si vendés por Instagram o WhatsApp, sí: productos, servicios o profesiones.'],['¿Cuánto tiempo me lleva?','Una clase de 90 minutos por semana y un rato para practicar.'],['¿Recibo certificado?','Sí, al terminar el programa recibís un certificado de finalización.'],['¿Y si no se completa el grupo?','La apertura está sujeta a un mínimo de inscriptas. Si no se llega, te devolvemos el dinero o pasás a la edición siguiente.']];
 document.getElementById('faq').innerHTML=faq.map(f=>`<details class="rv"><summary>${f[0]}<span class="pl">+</span></summary><p>${f[1]}</p></details>`).join('');
 const mq=['tu marca, clara','contenido que atrae','carruseles que se guardan','reels desde el celu','DMs que venden','en grupo y en vivo'];
 const one=mq.map(t=>`<span>${t} <i>✦</i></span>`).join('');
