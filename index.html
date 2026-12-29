@@ -249,8 +249,8 @@ nav .cta:hover{background:var(--ink);color:var(--bg)}
     </div>
     <div class="card rv">
       <span class="tag" id="ptag">2x1 navideño hasta el 1/1</span>
-      <div class="now" id="pnow">$90.000<span class="pc">el programa completo: 5 clases + materiales</span></div>
-      <div class="sub" id="psub">o 2 cuotas de $48.000 · transferencia o Mercado Pago</div>
+      <div class="now" id="pnow">$60.000<span class="pc">el programa completo: 5 clases + materiales</span></div>
+      <div class="sub" id="psub">o 2 cuotas de $32.000 · transferencia o Mercado Pago</div>
       <div class="pre" id="ppre">2x1 navideño: <b>vení con una amiga</b> reservando hasta el 1 de enero</div>
       <div class="cd" id="cd" aria-label="Tiempo que queda del 2x1"><div><b id="dd">0</b><small>días</small></div><div><b id="hh">0</b><small>horas</small></div><div><b id="mm">0</b><small>min</small></div><div><b id="ss">0</b><small>seg</small></div></div>
       <div class="seats"><div class="t"><span>Cupos por grupo</span><b>10</b></div><div class="bar"><i id="seat"></i></div></div>
@@ -299,7 +299,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 <footer><div class="wrap"><span>© 2026 delia's studio · San Justo, Santa Fe · WhatsApp 3498 430026</span><a href="https://www.instagram.com/deliatoffolini_/" target="_blank" rel="noopener">@deliatoffolini_</a></div></footer>
-<div class="float" id="float"><a class="btn" href="#precio">Reservá tu lugar · $90.000 <span class="ar">→</span></a></div>
+<div class="float" id="float"><a class="btn" href="#precio">Reservá tu lugar · $60.000 <span class="ar">→</span></a></div>
 
 <script>
 {
@@ -316,7 +316,7 @@ const steps=[
 document.getElementById('steps').innerHTML=steps.map((s,i)=>`<article class="step"><div class="n">0${i+1}</div><div><h3>${s[0]}</h3><p>${s[1]}</p></div><span class="wk">${s[2]}</span></article>`).join('');
 const inc=['5 clases en vivo de 90 minutos, con grabación','Plantillas de carruseles editables en Canva','Tu manual de marca e identidad visual editable','Calendario de contenido de 30 días','Guiones de DM para consultas y ventas','Planilla para analizar métricas y estadísticas','Grupo de WhatsApp durante las 5 semanas','Revisión de tu perfil al empezar y al terminar','Devoluciones de tus posteos y reels','Una consulta individual de 20 minutos','Certificado de finalización'];
 document.getElementById('inc').innerHTML=inc.map((t,i)=>`<li class="rv" style="transition-delay:${i*.06}s">${SP}<span>${t}</span></li>`).join('');
-const faq=[['¿Para quién es?','Para emprendedoras y profesionales que venden, o quieren vender, por Instagram. No hace falta saber de diseño, edición ni IA.'],['¿Cuánto sale?','$90.000 el programa completo, o 2 cuotas de $48.000. Por transferencia o Mercado Pago.'],['¿Cómo es el 2x1?','Reservando hasta el 1 de enero, venís con una amiga y pagan un solo lugar.'],['¿Y si no puedo estar en vivo?','Todas las clases quedan grabadas y podés hacer tus consultas en el grupo de WhatsApp.'],['¿Sirve para mi rubro?','Si vendés por Instagram o WhatsApp, sí: productos, servicios o profesiones.'],['¿Cuánto tiempo me lleva?','Una clase de 90 minutos por semana y un rato para practicar.'],['¿Recibo certificado?','Sí, al terminar el programa recibís un certificado de finalización.'],['¿Y si no se completa el grupo?','La apertura está sujeta a un mínimo de inscriptas. Si no se llega, te devolvemos el dinero o pasás a la edición siguiente.']];
+const faq=[['¿Para quién es?','Para emprendedoras y profesionales que venden, o quieren vender, por Instagram. No hace falta saber de diseño, edición ni IA.'],['¿Cuánto sale?','$60.000 el programa completo, o 2 cuotas de $32.000. Por transferencia o Mercado Pago.'],['¿Cómo es el 2x1?','Reservando hasta el 1 de enero, venís con una amiga y pagan un solo lugar.'],['¿Y si no puedo estar en vivo?','Todas las clases quedan grabadas y podés hacer tus consultas en el grupo de WhatsApp.'],['¿Sirve para mi rubro?','Si vendés por Instagram o WhatsApp, sí: productos, servicios o profesiones.'],['¿Cuánto tiempo me lleva?','Una clase de 90 minutos por semana y un rato para practicar.'],['¿Recibo certificado?','Sí, al terminar el programa recibís un certificado de finalización.'],['¿Y si no se completa el grupo?','La apertura está sujeta a un mínimo de inscriptas. Si no se llega, te devolvemos el dinero o pasás a la edición siguiente.']];
 document.getElementById('faq').innerHTML=faq.map(f=>`<details class="rv"><summary>${f[0]}<span class="pl">+</span></summary><p>${f[1]}</p></details>`).join('');
 const mq=['tu marca, clara','contenido que atrae','carruseles que se guardan','reels desde el celu','DMs que venden','en grupo y en vivo'];
 const one=mq.map(t=>`<span>${t} <i>✦</i></span>`).join('');
